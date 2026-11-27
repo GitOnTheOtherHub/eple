@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+    <header>
+        <h1>Den akademiske kantine</h1>
+        <p><a href="/register">Registrer ny bruker</a></p>
+        <p><a href="/login">Logg inn</a></p>
+{{ super() }}
+    <div class="intro">
+        <p>Velkommen til vår digitale kantine<br>
+        Her har vi en del ting du kan muligens være interesert i<br>
+        Bruk navbaren vår til å navigere gjennom nettisden vår</br></p>
+    </div>
+    </header>
+
+{% endblock %}
+
+{% extends 'base.html' %}
+
+{% block title %} Hjemmeside {% endblock %}

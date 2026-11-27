@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %} Varer {% endblock %}
+
+{% block content %}
+<header>
+    <h1>Varer vi har</h1>
+{{ super() }}
+</header>
+{% for vare in varer[:4] %}
+    <h2>{{ vare.navn }}</h2>
+    <p>{{ vare.beskrivelse }}</p>
+    <p>{{ vare.pris }}</p>
+{% if vare.bilde %}
+    <img class="bilder" src="{{  vare.bilde  }}" alt="">
+{% endif %}
+{% endfor %}
+
+
+{% endblock %}

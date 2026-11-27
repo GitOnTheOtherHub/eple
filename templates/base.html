@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/style.css">
+    <title>{% block title %} Navigasjon {% endblock %}</title>
+</head>
+<body>
+    {% block content %}
+        <nav>
+            <ul>
+                <li><a href="{{ url_for('index') }}">Hjemmeside</a></li>
+                <li><a href="{{ url_for('meny') }}">Meny</a></li>
+                <li><a href="{{ url_for('varer') }}">Varer</a></li>
+                <li><a href="{{ url_for('kontakt') }}">Kontakt</a></li>
+            </ul>
+        </nav>
+    {% endblock %}
+</body>
+</html>
